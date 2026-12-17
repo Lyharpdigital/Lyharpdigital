@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Aminullah Olatunji (Lekan) 👋
 
-<!--
-**Lyharpdigital/Lyharpdigital** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Shopify Developer | Founder of Lysharp Digital**
 
-Here are some ideas to get you started:
+I design, build and improve Shopify stores. I've worked with Shopify for 5+ years and launched 50+ stores. You work directly with me from start to finish.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I do
+- Custom Shopify store design and Liquid theme customization
+- Conversion rate optimization (CRO)
+- SEO and speed optimization
+- Google Merchant Center compliance and product feeds
+- Google, Meta and TikTok Ads setup
+- Email marketing
+
+### Selected work
+- **ExtraPoints:** mobile-first redesign work and product data rewrite for a streetwear store
+- **Nest Flow:** clothing store build for the US market
+- **NovexaTech:** catalog cleanup, policy pages and product feed setup
+- **GameRich Solutions:** GoHighLevel setup and CRM build
+
+### Tools
+Shopify · Liquid · GoHighLevel · Klaviyo · Google Merchant Center · Canva
+
+### Work with me
+[Website](https://lysharpdigital.com) · [Upwork](https://www.upwork.com/freelancers/~01531a99f12771ffa8) · [Instagram](https://www.instagram.com/lysharp.digital) · [TikTok](https://www.tiktok.com/@lysharpdigital_) · [Email](mailto:lekan@lysharpdigital.com)
